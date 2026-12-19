@@ -1,4 +1,3 @@
-
 # CampusLink-HA
 
 **A resilient, multi-site college network designed and tested in Cisco Packet Tracer (CCNA Domains 1 to 4).**
@@ -127,16 +126,16 @@ PAT (overload), SNMP, QoS and wireless SSID configuration, IPv6.
 ## How to open the lab
 Open `CampusLink-HA.pkt` in Cisco Packet Tracer 8.x. Device configurations are saved in each device.
 
-## Repository structure
-```
-CampusLink-HA/
-  README.md
-  CampusLink-HA.pkt
-  screenshots/
-```
-
 ## Skills demonstrated
-IPv4, VLSM, VLANs, 802.1Q trunking, EtherChannel (LACP), Rapid-PVST, inter-VLAN routing, HSRP, OSPF, DHCP and relay, DNS, static and dynamic NAT, NTP, syslog, Cisco IOS troubleshooting
+- IPv4 Addressing and VLSM
+- VLANs and 802.1Q Trunking
+- EtherChannel (LACP) and Rapid-PVST
+- Inter-VLAN Routing
+- HSRP (Gateway Redundancy)
+- OSPF Routing
+- DHCP and DHCP Relay
+- DNS Configuration
+- Static and Dynamic NAT
+- NTP and Syslog
+- Cisco IOS Configuration and Troubleshooting
 =======
-
-
