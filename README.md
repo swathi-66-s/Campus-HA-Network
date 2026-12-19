@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # CampusLink-HA
 
 **A resilient, multi-site college network designed and tested in Cisco Packet Tracer (CCNA Domains 1 to 4).**
@@ -138,5 +138,5 @@ CampusLink-HA/
 ## Skills demonstrated
 IPv4, VLSM, VLANs, 802.1Q trunking, EtherChannel (LACP), Rapid-PVST, inter-VLAN routing, HSRP, OSPF, DHCP and relay, DNS, static and dynamic NAT, NTP, syslog, Cisco IOS troubleshooting
 =======
-# campuslink-ha-network
->>>>>>> ce52467bcccbaddeeec3bdb2f3340883b64da959
+
+
